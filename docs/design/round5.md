@@ -12,7 +12,7 @@ This round follows Andres's review of round 4 (2026-11-27). It builds on `round4
 
 ## Assets
 
-- **Real frames:** `~/.local/share/greyscreen-design/frames/hero-1.jpg`, `hero-2.jpg`, `clip-1.jpg` to `clip-4.jpg`. They are 1920×1080. Use them as image fills with `object-fit: cover` (`<img src="paper-asset:///Users/andres/.local/share/greyscreen-design/frames/…">`).
+- **Real frames:** `~/.local/share/greyscreen-design/frames/hero-1.jpg`, `hero-2.jpg`, `clip-1.jpg` to `clip-4.jpg`. They are 1920×1080. Use them as image fills with `object-fit: cover`.
 - **Official icons:** `~/.local/share/greyscreen-design/lol-icons/`:
   - the coloured minimap set (`tower.png`, `baron.png`, `riftherald.png`, `grub.png`, `dragon_<type>.png`, `inhibitor.png`);
   - `official/` for kill, death, assist and the monochrome objectives. `official/README.md` lists them.
